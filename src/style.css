@@ -47,7 +47,3 @@
 @import './styles/layout/phone.css';
 /* no hover, then finger-sized targets on every layout */
 @import './styles/layout/touch.css';
-/* Show only Cylinder in the shape picker */
-.shape-picker .shape:not([data-shape="cylinder"]) {
-  display: none !important;
-}
