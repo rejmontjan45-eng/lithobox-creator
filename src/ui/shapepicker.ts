@@ -21,7 +21,7 @@ const CARD_IMAGE: Record<string, string> = {
 };
 
 /** The shapes with a card, in card order; the 3D tree is a Christmas design, offered in the Christmas row only. */
-export const pickerShapes = (): ShapeDefinition[] => shapes.filter((x) => x.id !== 'tree3d');
+export const pickerShapes = (): ShapeDefinition[] => shapes.filter((x) => x.id === 'cylinder');
 
 /** A shape card's picture. index.html preloads them all (see CARD PICTURES there). */
 export const shapeCardImage = (id: string): string => `/img/lithophane-${CARD_IMAGE[id] ?? id}-card.jpg`;
